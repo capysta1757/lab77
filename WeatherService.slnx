@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="WeatherService.vcxproj" />
+  <Project Path="WeatherService.vcxproj" Id="c37d309c-514e-4d71-bebc-417b168a0b47" />
 </Solution>

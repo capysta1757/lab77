@@ -2,6 +2,7 @@
 #include <Windows.h> 
 #include "JsonService.h"
 #include "Weather.h"
+#include "XmlService.h"
 
 using namespace std;
 
@@ -11,5 +12,10 @@ int main() {
     JsonService js;
     Weather w = js.getWeather("weather.json");
     w.print();
+    cout << "--------------------------------------\n";
+    XmlService xs;
+    Weather w2 = xs.getWeather("weather.xml");
+    w2.print();
+
     return 0;
 }
